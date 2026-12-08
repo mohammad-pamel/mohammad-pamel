@@ -5,7 +5,7 @@
 
 <br/>
 
-**MERN Stack Developer** · Building clean, scalable & secure web applications with TypeScript, Next.js, PostgreSQL & Prisma.
+**Full Stack Developer** · Building clean, scalable & secure web applications with TypeScript, Next.js, PostgreSQL & Prisma.
 
 <br/>
 
@@ -19,56 +19,85 @@
 
 ## 🚀 About Me
 
-- 🔭 I'm currently working on **MERN & PERN Stack projects**
-- 🌱 I'm currently learning ** · Docker**
-- 💬 Ask me about **React, Next.js, Node.js, MongoDB, Express, PostgreSQL, Typescript**
-- 📫 Reach me at **mohammadpamel12345@gmail.com**
-- 🌍 Based in **Bangladesh 🇧🇩**
-- ⚡ Fun fact: I debug with `console.log` and I'm not ashamed
+- 👋 Hi, I'm **Mohammad Pamel**, a Full Stack Web Developer.
+- 💻 I'm currently building web applications using **MERN & PERN Stack**.
+- 🌱 I'm currently learning **Docker** and exploring modern development technologies.
+- 🛠️ I work with **JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and Prisma ORM**.
+- 💬 Ask me about **Full Stack Development, React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and REST APIs**.
+- 🌐 Explore my [Portfolio](https://mohammad-pamel-phi-six-55.vercel.app).
+- 📄 Check out my [Resume](https://drive.google.com/file/d/1kXS41V5zMunPvY73uOzFyQZpk4IP4vFv/view?usp=sharing).
+- 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/mohammad-pamel).
+- 📫 Reach me at **[mohammadpamel12345@gmail.com](mailto:mohammadpamel12345@gmail.com)**.
 
 ---
 
-## 🛠️ Tech Stack
+⚡ **Fun fact:** I debug with `console.log()` and I'm not ashamed!
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+
+
+---
+
+## 💻 Tech Stack
+
+**Programming Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Frontend Development**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-**Backend & Database**  
+**Backend Development**
+
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-4CAF50?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Database & ORM**
+
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-**Payment Gateway & API**  
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![SSLCommerz](https://img.shields.io/badge/SSLCommerz-006A4E?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-4CAF50?style=for-the-badge)
-![Role Based Auth](https://img.shields.io/badge/Role--Based_Auth-FF6B6B?style=for-the-badge)
-![Authentication](https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+**Deployment & Hosting**
 
-**Tools & Others**  
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+**Tools & Technologies**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+
+**Payment Integration**
+
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![SSLCommerz](https://img.shields.io/badge/SSLCommerz-006A4E?style=for-the-badge)
+![bKash](https://img.shields.io/badge/bKash-E2136E?style=for-the-badge)
+
 ---
+
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<!-- <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohammad-pamel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=1D9E75&icon_color=1D9E75" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammad-pamel&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=1D9E75" />
-</div>
+</div> -->
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=mohammad-pamel&theme=default&hide_border=true&ring=1D9E75&fire=1D9E75&currStreakLabel=1D9E75" />
@@ -90,26 +119,30 @@
 ---
 ## 🤝 Let's Connect
 
+
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-pamel-04ab07352)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/mohammad.pamel.2024)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1D9E75?style=for-the-badge&logo=vercel&logoColor=white)](https://mohammad-pamel-phi-six-55.vercel.app)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/pamel55)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadpamel12345@gmail.com)
+
 </div>
+
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=mohammad-pamel&theme=nord&no-frame=true&no-bg=true&column=4&margin-w=8" />
-</div>
+</div> -->
 
 ---
 ## 📈 Contribution Graph
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammad-pamel&theme=github&hide_border=true" />
-</div>
+</div> -->
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mohammad-pamel&style=flat-square&color=1D9E75)
 
