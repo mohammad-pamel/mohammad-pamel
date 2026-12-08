@@ -19,7 +19,7 @@
 
 ## 🚀 About Me
 
-- 👋 Hi, I'm **Mohammad Pamel**, a Full Stack Web Developer.
+- 👋 Hi, I'm **Md. Anisuzzaman Pamel**, a Full Stack Web Developer.
 - 💻 I'm currently building web applications using **MERN & PERN Stack**.
 - 🌱 I'm currently learning **Docker** and exploring modern development technologies.
 - 🛠️ I work with **JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and Prisma ORM**.
@@ -131,9 +131,11 @@
 </div>
 
 
+
+<!-- 
 ## 🏆 GitHub Trophies
 
-<!-- <div align="center">
+<div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=mohammad-pamel&theme=nord&no-frame=true&no-bg=true&column=4&margin-w=8" />
 </div> -->
 
