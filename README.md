@@ -1,5 +1,11 @@
 <div align="center">
 
+<div align="center">
+  <img src="./github-banner.png" alt="Md. Anisuzzaman Pamel - Full Stack Web Developer" width="100%" />
+</div>
+
+<br/>
+
 <!-- Animated typing header -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=1D9E75&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Anisuzzaman+Pamel" alt="Typing SVG" />
 
