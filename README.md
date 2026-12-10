@@ -17,7 +17,7 @@
 
 ![Available](https://img.shields.io/badge/Available_for_Work-1D9E75?style=flat-square&logoColor=white)
 ![Open Source](https://img.shields.io/badge/Open_Source_Enthusiast-185FA5?style=flat-square&logoColor=white)
-![Bangladesh](https://img.shields.io/badge/Based_in_Bangladesh-854F0B?style=flat-square&logoColor=white)
+<!-- ![Bangladesh](https://img.shields.io/badge/Based_in_Bangladesh-854F0B?style=flat-square&logoColor=white) -->
 
 </div>
 
