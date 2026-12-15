@@ -100,10 +100,10 @@
 
 ## 📊 GitHub Stats
 
-<!-- <div align="center">
+ <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohammad-pamel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=1D9E75&icon_color=1D9E75" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammad-pamel&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=1D9E75" />
-</div> -->
+</div> 
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=mohammad-pamel&theme=default&hide_border=true&ring=1D9E75&fire=1D9E75&currStreakLabel=1D9E75" />
@@ -138,19 +138,19 @@
 
 
 
-<!-- 
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=mohammad-pamel&theme=nord&no-frame=true&no-bg=true&column=4&margin-w=8" />
-</div> -->
+</div> 
 
 ---
 ## 📈 Contribution Graph
 
-<!-- <div align="center">
+ <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammad-pamel&theme=github&hide_border=true" />
-</div> -->
+</div> 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mohammad-pamel&style=flat-square&color=1D9E75)
 
