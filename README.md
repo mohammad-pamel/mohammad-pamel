@@ -1,7 +1,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="./github-banner.png" alt="Md. Anisuzzaman Pamel - Full Stack Web Developer" width="100%" />
+  <img src="./github-banner-img.png" alt="Md. Anisuzzaman Pamel - Full Stack Web Developer" width="100%" />
 </div>
 
 <br/>
