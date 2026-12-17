@@ -1,4 +1,4 @@
-<div align="center">
+-<div align="center">
 
 <div align="center">
   <img src="./github-banner-img-1.png" alt="Md. Anisuzzaman Pamel - Full Stack Web Developer" width="100%" />
@@ -27,9 +27,9 @@
 
 - 👋 Hi, I'm **Md. Anisuzzaman Pamel**, a Full Stack Web Developer.
 - 💻 I'm currently building web applications using **MERN & PERN Stack**.
-- 🌱 I'm currently learning **Docker** and exploring modern development technologies.
-- 🛠️ I work with **JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and Prisma ORM**.
-- 💬 Ask me about **Full Stack Development, React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and REST APIs**.
+- 🌱 I'm currently learning **LLM**, **RAG** and **Hugging-Face** and exploring modern development technologies.
+- 🛠️ I work with **JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, Prisma ORM, Docker and CI/CD**.
+- 💬 Ask me about **Full Stack Development, Typescript, React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, Docker and REST APIs**.
 - 🌐 Explore my [Portfolio](https://mohammad-pamel-phi-six-55.vercel.app).
 - 📄 Check out my [Resume](https://drive.google.com/file/d/1kXS41V5zMunPvY73uOzFyQZpk4IP4vFv/view?usp=sharing).
 - 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/mohammad-pamel).
@@ -79,6 +79,8 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 **Tools & Technologies**
 
